@@ -23,7 +23,7 @@ testable, and documented code (FastAPI, Django, SQLAlchemy). Started coding
 before the mass adoption of AI assistants — I can write code independently
 without AI and effectively use AI tools to accelerate development, review, and
 debugging: Cursor (since February 2025), then Codex (6 months), currently
-Claude Code (plus ChatGPT, Copilot).
+Claude Code.
 
 ───────────────────────────────────────────────────────────────────────────────
                             KEY SKILLS
@@ -42,7 +42,7 @@ OpenAPI/Swagger documentation
 ───────────────────────────────────────────────────────────────────────────────
 
 DevMark — Backend Developer / Feature Lead (Python/FastAPI)
-Nov 2023 — Present
+Feb 2025 — Present
 Intercity Bus Transportation Automation Platform (web + mobile clients,
 external integrations)
 ................................................................................
@@ -77,7 +77,7 @@ Stack: Python, FastAPI, PostgreSQL, SQLAlchemy, Celery, Redis, Docker, Pytest,
 ────────────────────────────────────────────────────────────────────────────────
 
 DevMark — Backend Developer / Feature Lead, AI (Python / Django Ninja)
-Nov 2023 — Mar 2024 (parallel projects)
+Nov 2023 — Present
 AI-Powered Call Analytics Platform
 ................................................................................
 
@@ -165,9 +165,8 @@ Spanish — Learning
   retry, fallback, state management, embedding caching.
 - Actively use AI coding assistants to accelerate development, generate tests,
   find bugs, and optimize: Cursor since February 2025, then 6 months with
-  Codex, currently Claude Code (also ChatGPT, Copilot). Also write code
-  independently without AI helpers — skilled at effectively combining both
-  approaches.
+  Codex, currently Claude Code. Also write code independently without AI
+  helpers — skilled at effectively combining both approaches.
 - Multithreading and multiprocessing practice: GIL awareness, ThreadPool/
   ProcessPool usage, profiling and contention reduction.
 - Experience with message brokers (Celery, RabbitMQ, Kafka), designing
