@@ -18,11 +18,12 @@ experience developing high-load web services, microservices, and ETL pipelines.
 Experience with asynchronous services (async/await), multithreading and
 multiprocessing (threading, multiprocessing), PostgreSQL schema design, and
 query optimization. Practical experience integrating LLM/OpenAI in production
-services and working with message brokers (Celery, Redis). I write
-clean, testable, and documented code (FastAPI, Django, SQLAlchemy). Started
-coding before the mass adoption of AI assistants — I can write code
-independently without AI and effectively use AI tools (Cursor, Copilot, ChatGPT,
-etc.) to accelerate development, review, and debugging.
+services and working with message brokers (Celery, Redis). I write clean,
+testable, and documented code (FastAPI, Django, SQLAlchemy). Started coding
+before the mass adoption of AI assistants — I can write code independently
+without AI and effectively use AI tools to accelerate development, review, and
+debugging: Cursor (since February 2025), then Codex (6 months), currently
+Claude Code (plus ChatGPT, Copilot).
 
 ───────────────────────────────────────────────────────────────────────────────
                             KEY SKILLS
@@ -162,8 +163,9 @@ Spanish — Learning
   decomposition to microservices, data contract design.
 - Experience integrating LLM in production: response handling, timeouts,
   retry, fallback, state management, embedding caching.
-- Actively use AI assistants (Cursor, Copilot, ChatGPT) to accelerate
-  development, generate tests, find bugs, and optimize. Also write code
+- Actively use AI coding assistants to accelerate development, generate tests,
+  find bugs, and optimize: Cursor since February 2025, then 6 months with
+  Codex, currently Claude Code (also ChatGPT, Copilot). Also write code
   independently without AI helpers — skilled at effectively combining both
   approaches.
 - Multithreading and multiprocessing practice: GIL awareness, ThreadPool/
